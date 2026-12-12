@@ -1,2 +1,2 @@
 # Riyen-Update
-Riyen-Update 0.0.5
+Riyen-Update 0.0.6
